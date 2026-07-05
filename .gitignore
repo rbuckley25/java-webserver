@@ -1,0 +1,42 @@
+# ==========================================
+# 1. Java & Maven Build Artifacts
+# ==========================================
+# Never commit compiled class files or the target directory
+target/
+*.class
+*.war
+*.ear
+*.jar
+
+# ==========================================
+# 2. Neovim & LSP Cache Files
+# ==========================================
+# Swp files generated while writing code
+*.swp
+*.swo
+*~
+
+# Crucial for JDTLS! The Java language server will generate 
+# a massive project index directory right inside your project folder.
+.jdtls/
+.lsp/
+
+# ==========================================
+# 3. macOS Specific System Files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon\r
+
+# ==========================================
+# 4. Universal IDE Noise (Just in case)
+# ==========================================
+# IntelliJ, Eclipse, and VSCode settings files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+.vscode/
